@@ -1,0 +1,175 @@
+placeDcid,placeName,Date:Median_Income_Household,Value:Median_Income_Household,Source:Median_Income_Household
+geoId/06001,Alameda County,2022,122488,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06001,Alameda County,2023,126240,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06001,Alameda County,2024,129367,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06003,Alpine County,2022,101125,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06003,Alpine County,2023,110781,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06003,Alpine County,2024,105521,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06005,Amador County,2022,74853,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06005,Amador County,2023,81526,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06005,Amador County,2024,88044,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06007,Butte County,2022,66085,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06007,Butte County,2023,68574,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06007,Butte County,2024,67928,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06009,Calaveras County,2022,77526,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06009,Calaveras County,2023,79877,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06009,Calaveras County,2024,78647,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06011,Colusa County,2022,69619,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06011,Colusa County,2023,75149,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06011,Colusa County,2024,75672,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06013,Contra Costa County,2022,120020,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06013,Contra Costa County,2023,125727,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06013,Contra Costa County,2024,127229,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06015,Del Norte County,2022,61149,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06015,Del Norte County,2023,66780,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06015,Del Norte County,2024,67058,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06017,El Dorado County,2022,99246,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06017,El Dorado County,2023,106190,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06017,El Dorado County,2024,108845,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06019,Fresno County,2022,67756,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06019,Fresno County,2023,71434,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06019,Fresno County,2024,74201,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06021,Glenn County,2022,64033,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06021,Glenn County,2023,70487,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06021,Glenn County,2024,67139,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06023,Humboldt County,2022,57881,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06023,Humboldt County,2023,61135,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06023,Humboldt County,2024,61160,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06025,Imperial County,2022,53847,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06025,Imperial County,2023,56393,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06025,Imperial County,2024,57681,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06027,Inyo County,2022,63417,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06027,Inyo County,2023,72432,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06027,Inyo County,2024,73991,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06029,Kern County,2022,63883,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06029,Kern County,2023,67660,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06029,Kern County,2024,70210,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06031,Kings County,2022,68540,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06031,Kings County,2023,68750,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06031,Kings County,2024,70995,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06033,Lake County,2022,56259,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06033,Lake County,2023,58738,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06033,Lake County,2024,60621,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06035,Lassen County,2022,59515,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06035,Lassen County,2023,64395,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06035,Lassen County,2024,67403,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06037,Los Angeles County,2022,83411,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06037,Los Angeles County,2023,87760,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06037,Los Angeles County,2024,90112,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06039,Madera County,2022,73543,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06039,Madera County,2023,75496,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06039,Madera County,2024,76627,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06041,Marin County,2022,142019,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06041,Marin County,2023,142785,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06041,Marin County,2024,149091,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06043,Mariposa County,2022,60021,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06043,Mariposa County,2023,65378,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06043,Mariposa County,2024,68412,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06045,Mendocino County,2022,61335,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06045,Mendocino County,2023,64688,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06045,Mendocino County,2024,68092,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06047,Merced County,2022,64772,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06047,Merced County,2023,65044,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06047,Merced County,2024,65510,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06049,Modoc County,2022,54962,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06049,Modoc County,2023,56648,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06049,Modoc County,2024,59455,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06051,Mono County,2022,82038,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06051,Mono County,2023,86953,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06051,Mono County,2024,99415,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06053,Monterey County,2022,91043,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06053,Monterey County,2023,94486,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06053,Monterey County,2024,97230,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06055,Napa County,2022,105809,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06055,Napa County,2023,108970,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06055,Napa County,2024,111471,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06057,Nevada County,2022,79395,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06057,Nevada County,2023,84905,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06057,Nevada County,2024,89882,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06059,Orange County,2022,109361,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06059,Orange County,2023,113702,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06059,Orange County,2024,116289,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06061,Placer County,2022,109375,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06061,Placer County,2023,114678,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06061,Placer County,2024,115998,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06063,Plumas County,2022,67885,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06063,Plumas County,2023,64946,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06063,Plumas County,2024,66031,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06065,Riverside County,2022,84505,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06065,Riverside County,2023,89672,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06065,Riverside County,2024,93074,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06067,Sacramento County,2022,84010,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06067,Sacramento County,2023,88724,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06067,Sacramento County,2024,92175,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06069,San Benito County,2022,104451,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06069,San Benito County,2023,108289,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06069,San Benito County,2024,114394,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06071,San Bernardino County,2022,77423,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06071,San Bernardino County,2023,82184,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06071,San Bernardino County,2024,85478,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06073,San Diego County,2022,96974,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06073,San Diego County,2023,102285,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06073,San Diego County,2024,106268,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06075,San Francisco County,2022,136689,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06075,San Francisco County,2023,141446,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06075,San Francisco County,2024,140970,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06077,San Joaquin County,2022,82837,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06077,San Joaquin County,2023,88531,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06077,San Joaquin County,2024,92179,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06079,San Luis Obispo County,2022,90158,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06079,San Luis Obispo County,2023,93398,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06079,San Luis Obispo County,2024,97446,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06081,San Mateo County,2022,149907,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06081,San Mateo County,2023,156000,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06081,San Mateo County,2024,158855,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06083,Santa Barbara County,2022,92332,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06083,Santa Barbara County,2023,95977,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06083,Santa Barbara County,2024,98161,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06085,Santa Clara County,2022,153792,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06085,Santa Clara County,2023,159674,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06085,Santa Clara County,2024,164281,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06087,Santa Cruz County,2022,104409,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06087,Santa Cruz County,2023,109266,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06087,Santa Cruz County,2024,111093,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06089,Shasta County,2022,68347,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06089,Shasta County,2023,71931,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06089,Shasta County,2024,72636,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06091,Sierra County,2022,61108,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06091,Sierra County,2023,60000,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06091,Sierra County,2024,63355,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06093,Siskiyou County,2022,53898,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06093,Siskiyou County,2023,55499,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06093,Siskiyou County,2024,59095,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06095,Solano County,2022,97037,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06095,Solano County,2023,99994,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06095,Solano County,2024,100401,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06097,Sonoma County,2022,99266,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06097,Sonoma County,2023,102840,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06097,Sonoma County,2024,104674,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06099,Stanislaus County,2022,74872,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06099,Stanislaus County,2023,79661,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06099,Stanislaus County,2024,81468,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06101,Sutter County,2022,72654,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06101,Sutter County,2023,75450,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06101,Sutter County,2024,79704,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06103,Tehama County,2022,59029,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06103,Tehama County,2023,61834,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06103,Tehama County,2024,63784,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06105,Trinity County,2022,47317,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06105,Trinity County,2023,53498,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06105,Trinity County,2024,53002,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06107,Tulare County,2022,64474,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06107,Tulare County,2023,69489,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06107,Tulare County,2024,71300,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06109,Tuolumne County,2022,70432,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06109,Tuolumne County,2023,72259,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06109,Tuolumne County,2024,77404,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06111,Ventura County,2022,102141,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06111,Ventura County,2023,107327,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06111,Ventura County,2024,109797,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06113,Yolo County,2022,85097,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06113,Yolo County,2023,88818,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06113,Yolo County,2024,91752,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06115,Yuba County,2022,66693,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06115,Yuba County,2023,73313,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
+geoId/06115,Yuba County,2024,76373,https://data.census.gov/cedsci/table?q=S1901&tid=ACSST5Y2024.S1901
